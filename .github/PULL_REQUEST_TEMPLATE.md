@@ -1,6 +1,6 @@
-<!-- One ticket, one pull request. -->
+Closes #N
 
-Closes #
+**Replace `N` with your issue number** (it is on the **Issues** tab). Without that line this merges and your ticket stays where it is.
 
-<!-- Replace the blank above with your ticket's issue number, e.g. `Closes #1`,
-     so merging this pull request submits the ticket. -->
+## What I did
+
